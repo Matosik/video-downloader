@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist-packages/
+.eggs/
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# Inno Setup output
+Output/
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+
+# IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# App settings (personal data)
+.ytdownloader_settings.json
+
+# Temp build folders
+ytdl_dist/
+ytdl_build/
+
+# Logs
+*.log
